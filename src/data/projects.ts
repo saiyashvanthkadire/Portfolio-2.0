@@ -136,7 +136,7 @@ export const projects: ProjectItem[] = [
   {
     id: 'godsi-ai',
     title: 'GodsI AI',
-    status: 'In Progress',
+    status: 'Completed',
     description:
       'GodsI AI is a warm, local-first daily companion for college students — built around Amma, a caring mother-style AI presence that helps students wake up on time, reach class, track attendance, manage study routines, cut down distractions, and keep up with college deadlines.',
     highlights: [
@@ -264,10 +264,10 @@ export const projects: ProjectItem[] = [
         ],
       },
     ],
-    categories: ['AI / Machine Learning', 'In Progress'],
+    categories: ['AI / Machine Learning'],
     githubUrl: 'https://github.com/saiyashvanthkadire/gods-ai',
     liveUrl: 'https://gods-ai.vercel.app/',
     screenshotUrl: '/images/projects/godsi-ai.jpg',
-    accentLabel: 'Local-First AI Student Companion • In Progress',
+    accentLabel: 'Local-First AI Student Companion',
   },
 ];
