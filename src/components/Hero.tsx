@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, FileText, Mail, MapPin } from 'lucide-react';
-import profilePlaceholder from '../assets/profile-placeholder.svg';
+import profilePhoto from '../assets/profile.jpg';
 import { personalInfo } from '../data/personal';
 import { useDeviceCapabilities } from '../hooks/useDeviceCapabilities';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
@@ -184,7 +184,7 @@ export function Hero() {
           </div>
         </motion.div>
 
-        {/* Right SYK Studio Monogram Card */}
+        {/* Right Profile Photo Card */}
         <motion.div
           initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.97 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -194,11 +194,11 @@ export function Hero() {
           <div className="w-full max-w-[270px] sm:max-w-[330px]">
             <div className="atelier-card overflow-hidden p-2">
               <img
-                src={profilePlaceholder}
-                alt="SYK • Photo coming soon placeholder"
-                width={400}
-                height={420}
-                className="h-auto w-full rounded-xl object-cover"
+                src={profilePhoto}
+                alt="Portrait of Sai Yashvanth Kadire"
+                width={1254}
+                height={1254}
+                className="aspect-square w-full rounded-xl object-cover object-top"
               />
             </div>
 
